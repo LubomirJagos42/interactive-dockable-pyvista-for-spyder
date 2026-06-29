@@ -1,0 +1,15 @@
+# ----------------------------------------------------------------------------
+# Copyright © 2026, Lubomir Jagos
+#
+# Licensed under the terms of the MIT license
+# ----------------------------------------------------------------------------
+
+commit_message: '[ci skip] New %language% translation from Crowdin'
+append_commit_message: false
+files:
+  - source: /interactive_dockable_pyvista_for_spyder/spyder/locale/interactive_dockable_pyvista_for_spyder.pot
+    translation: /interactive_dockable_pyvista_for_spyder/interactive_dockable_pyvista_for_spyder/locale/%two_letters_code%/LC_MESSAGES/%file_name%.po
+    languages_mapping:
+      two_letters_code:
+        pt-BR: pt_BR
+        zh-CN: zh_CN
